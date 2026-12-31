@@ -75,7 +75,7 @@ function label() {
   const playing = !audio.paused && !noAudio;
   music.classList.toggle('playing', playing);
   music.setAttribute('aria-pressed', playing);
-  $('mlabel').textContent = noAudio ? 'Musik tidak ada' : playing ? 'Pause music' : 'Play music';
+  $('mlabel').textContent = noAudio ? 'Press Untuk On/Off' : playing ? 'Pause music' : 'Play music';
 }
 const lost = () => { noAudio = true; label(); };
 const play = () => { const p = audio.play(); if (p) p.catch(label); };
