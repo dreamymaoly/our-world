@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF5F1">
+<title>Our Little World — 2026 to 2027</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="h" viewBox="0 0 32 29"><path d="M16 28C6 21 1 15.500 1 9.200 1 4.600 4.500 1 9 1c2.900 0 5.500 1.600 7 4.200C17.500 2.600 20.100 1 23 1c4.500 0 8 3.600 8 8.200C31 15.500 26 21 16 28Z"/></symbol></svg>
+<div id="sky" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="night"></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="loader" role="status">
+  <div class="ring">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54"/><circle id="arc" cx="60" cy="60" r="54" pathLength="100"/></svg>
+    <svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><use href="#h"/></svg>
+  </div>
+  <b id="pct">0%</b>
+  <p>Preparing our little world...</p>
+</div>
+<noscript><style>#loader,#home{display:none!important}#story{display:block!important}.slide{position:relative!important;opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important}body{overflow:auto!important;height:auto!important}</style></noscript>
+
+<main id="home">
+  <div class="halo" aria-hidden="true"><i></i><i></i><i></i></div>
+  <small class="kicker">Made exclusively for you.</small>
+  <svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><use href="#h"/></svg>
+  <h1 data-split>WELCOME TO OUR LITTLE WORLD</h1>
+  <p>A little place filled with memories, love, and everything that makes us us.</p>
+  <strong class="years"><span>2026</span> <em aria-hidden="false">→</em> <span>2027</span></strong>
+  <button type="button" class="btn magnetic" id="enter">ENTER OUR WORLD ♡</button>
+</main>
+
+<div id="story" hidden>
+
+<section class="slide year" aria-label="A year with you"><div class="wrap">
+  <svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><use href="#h"/></svg>
+  <h2 data-split>2026, A YEAR WITH YOU.</h2>
+  <p class="lead">365 days passed, but somehow the little moments with you became some of my favourite memories.</p>
+  <p>Dari waktu yang kita habiskan bareng, obrolan random, sampai ketawa karena hal paling receh, you made ordinary days feel meaningful. Kita saling support, and that means so much to me. Our relationship is one of the things I treasure most, sayang.</p>
+  <div class="story">
+    <p>Sometimes, I wonder how something that started so simply could become something this meaningful.</p>
+    <p>Back then, I didn't really know what the future had prepared for us. I never expected that someone who came into my life would eventually become a person I look forward to talking to, sharing stories with, laughing with, and making memories with.</p>
+    <p>But somehow, it happened. And that someone was you.</p>
+    <p>Looking back, I'm glad our paths crossed. Because if there's one thing 2026 has taught me, it's that the most meaningful things in life sometimes come from the most unexpected beginnings.</p>
+    <p>I didn't know that day would become the beginning of something I'd be so grateful for.</p>
+    <p>And now, here we are. You and me. ♡</p>
+  </div>
+</div></section>
+
+<section class="slide little" aria-label="The little things"><div class="wrap">
+  <h2 data-split>THE LITTLE THINGS MATTER.</h2>
+  <div class="grid">
+    <article class="card"><h3><span class="num">01 <span class="dash">— </span></span>Our Random Conversations</h3><p>Topik apa pun jadi seru kalau ngobrolnya sama kamu.</p></article>
+    <article class="card"><h3><span class="num">02 <span class="dash">— </span></span>Our Silly Moments</h3><p>Being silly with you is one of my favourite ways to be myself.</p></article>
+    <article class="card"><h3><span class="num">03 <span class="dash">— </span></span>Our Little Adventures</h3><p>Ke mana pun, rasanya lebih asyik karena ada kamu.</p></article>
+    <article class="card"><h3><span class="num">04 <span class="dash">— </span></span>The Way We Support Each Other</h3><p>Knowing we're on the same side makes hard days lighter.</p></article>
+    <article class="card"><h3><span class="num">05 <span class="dash">— </span></span>The Moments We Laugh Together</h3><p>Ketawa kamu bisa bikin hariku langsung membaik.</p></article>
+    <article class="card"><h3><span class="num">06 <span class="dash">— </span></span>Simply Having You Around</h3><p>No big plan needed. Kamu ada aja udah cukup.</p></article>
+  </div>
+</div></section>
+
+<section class="slide photo" aria-label="A funny one"><div class="wrap">
+  <h2 data-split>Uhhh</h2>
+  <!-- FOTO: ganti assets/our-picture.jpg -->
+  <figure class="frame tilt"><img src="assets/kinda-funny.jpg" alt="Our picture" onerror="this.replaceWith('Foto belum ditemukan: assets/our-picture.jpg')"></figure>
+  <p class="note">I dunno this kinda funny tbh</p>
+</div></section>
+
+<section class="slide love" aria-label="Things I love"><div class="wrap">
+  <h2 data-split>THINGS I LOVE AND APPRECIATE ABOUT YOU.</h2>
+  <div class="grid">
+    <article class="card"><h3><span class="num">01 <span class="dash">— </span></span>Your Presence</h3><p>Thank you for making even the simplest moments feel special.</p></article>
+    <article class="card"><h3><span class="num">02 <span class="dash">— </span></span>Your Little Things</h3><p>Your random stories, silly jokes, and little habits always make me smile.</p></article>
+    <article class="card"><h3><span class="num">03 <span class="dash">— </span></span>Your Support</h3><p>Thank you for believing in me and encouraging me to keep going.</p></article>
+    <article class="card"><h3><span class="num">04 <span class="dash">— </span></span>Our Conversations</h3><p>From serious conversations to the most random topics, I treasure them all.</p></article>
+    <article class="card"><h3><span class="num">05 <span class="dash">— </span></span>Our Growth</h3><p>I'm grateful that we continue learning and growing together.</p></article>
+    <article class="card"><h3><span class="num">06 <span class="dash">— </span></span>You</h3><p>Above everything, I'm grateful to have you in my life.</p></article>
+  </div>
+</div></section>
+
+<section class="slide next" aria-label="Our 2027 chapter"><div class="wrap">
+  <h2 data-split>LET'S MAKE 2027 OUR NEXT BEAUTIFUL CHAPTER.</h2>
+  <p class="lead">A new year, a new chapter, and more memories waiting for us.</p>
+  <ul>
+    <li>More memories together</li><li>More laughter</li><li>More spontaneous moments</li><li>More honest conversations</li><li>Supporting each other's dreams</li><li>Growing individually and together</li><li>Celebrating every little achievement</li><li>Being patient and understanding</li><li>Making our relationship stronger</li><li>Creating more moments worth remembering</li>
+  </ul>
+  <p class="note">I don't expect every day to be perfect. I just hope that whatever comes our way, we continue choosing to understand each other, grow together, and make beautiful memories along the way.</p>
+</div></section>
+
+<section class="slide mail" aria-label="A letter for you"><div class="wrap">
+  <h2 data-split>A LETTER JUST FOR YOU.</h2>
+  <!-- SURAT: edit sesukamu -->
+  <button type="button" class="envelope" id="open" aria-controls="letter" aria-expanded="false">
+    <span class="flap" aria-hidden="true"></span><span class="seal" aria-hidden="true"><svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><use href="#h"/></svg></span>
+    <span class="hint">Tap to open your letter</span>
+  </button>
+  <div class="letter" id="letter" tabindex="-1" hidden>
+    <p>My love,</p>
+    <p>Makasih ya sudah ada di 2026 aku. Kalau aku lihat ke belakang, yang paling aku ingat bukan cuma hari-hari besar, tapi juga momen kecil: ngobrol nggak jelas, ketawa bareng, atau sekadar tahu kamu ada.</p>
+    <p>You mean more to me than I usually manage to say. Kamu bikin hari biasa terasa hangat, and I'm really grateful for that, Honeybee.</p>
+    <p>Di 2027, I want to keep showing up for you. Semoga kita terus saling support, saling dengerin, dan ngejar mimpi masing-masing sambil tetap pegangan tangan.</p>
+    <p>My pretty girl, aku nggak sabar bikin lebih banyak memories sama kamu. Amor, stay close, ya.</p>
+    <p>Here's to another chapter with you.</p>
+    <p><b>With all my love,<br>Your favourite boy ♡</b></p>
+  </div>
+</div></section>
+
+<section class="slide final" aria-label="Happy New Year"><div class="wrap">
+  <svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><use href="#h"/></svg>
+  <h2 data-split>HAPPY NEW YEAR, MY LOVE!</h2>
+  <p class="lead">Thank you for being part of my 2026. I can't wait to discover everything waiting for us in 2027.</p>
+  <strong class="motto">2026 WAS OUR STORY.<br>2027 IS OUR NEXT CHAPTER.</strong>
+  <figure class="frame tilt"><img src="assets/our-picture.jpeg" alt="Us celebrating New Year 2027"></figure>
+  <button type="button" class="btn magnetic" id="kiss">CLAIM YOUR NEW YEAR KISS ♡</button>
+  <div id="msg" hidden aria-live="polite">
+    <p class="lead">I love you, today, tomorrow, and in every chapter that comes after.</p>
+    <small>Made with love, just for you.</small>
+  </div>
+</div></section>
+
+<nav aria-label="Slides">
+  <button type="button" class="btn ghost" id="prev" aria-label="Previous"><span aria-hidden="true">←</span><span class="lbl">Previous</span></button>
+  <div class="meter"><span id="count" aria-live="polite">01 / 07</span><div class="bar" aria-hidden="true"><span id="prog"></span></div></div>
+  <button type="button" class="btn magnetic" id="next" aria-label="Next"><span class="lbl">Next</span><span aria-hidden="true">→</span></button>
+</nav>
+</div>
+
+<button type="button" id="music" hidden><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="mlabel">Play music</span></button>
+<audio id="audio" src="assets/background-music.wav" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
